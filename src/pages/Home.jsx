@@ -12,6 +12,7 @@ function Home() {
             {/* Mission statement  */}
             <h4> My Mission</h4>
             <p>My goal is to create a functional react website</p>
+            <p>Portfolio updated via CI/CD workflow!</p>
         </div>
         <button onClick={() => navigate('/about')} 
         style={{padding: '10px 25px', cursor: 'pointer'}}>
